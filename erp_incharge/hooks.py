@@ -145,6 +145,12 @@ app_license = "mit"
 # 	}
 # }
 
+doc_events = {
+	"Workflow": {
+		"before_validate": "erp_incharge.erp_incharge.doc_events.workflow.before_validate",
+	}
+}
+
 # Scheduled Tasks
 # ---------------
 
@@ -242,3 +248,10 @@ override_whitelisted_methods = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+
+fixtures = [
+	{"dt": "Custom Field", "filters": [["module", "in", "Erp Incharge"]]},
+]
+fixtures = [
+    {"doctype": "DocType", "filters": [["name", "in", ["Proforma Invoice"]]]}
+]
