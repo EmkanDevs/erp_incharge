@@ -5,6 +5,8 @@ app_description = "ERP INCHARGE"
 app_email = "info@accuratesystems.com.sa"
 app_license = "mit"
 
+required_apps = ["erpnext"]
+
 # Apps
 # ------------------
 
@@ -251,7 +253,5 @@ override_whitelisted_methods = {
 
 fixtures = [
 	{"dt": "Custom Field", "filters": [["module", "in", "Erp Incharge"]]},
-]
-fixtures = [
-    {"doctype": "DocType", "filters": [["name", "in", ["Proforma Invoice"]]]}
+	{"doctype": "DocType", "filters": [["name", "in", ["Proforma Invoice"]]]},
 ]
